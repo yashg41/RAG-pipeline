@@ -1,0 +1,14 @@
+# PDF and Image Processing
+PyMuPDF  # For reading and splitting PDF files (imported as 'fitz')
+Pillow   # For image manipulation (adding page numbers to images)
+
+# LLM Interaction
+openai>=1.0.0              # For interacting with OpenAI models (GPT-4, etc.)
+google-auth
+google-genai
+pydantic               # For data validation and defining schemas (schema.py)
+
+# Utilities
+loguru                 # For advanced and easy-to-use logging
+python-dotenv          # For loading environment variables from a .env file
+tqdm       
